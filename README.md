@@ -22,6 +22,6 @@ A sleek, modern implementation of the classic Snake game built with raw HTML, CS
 
 ## Play Now
 
-Deployed and ready to play on Vercel: [Live Demo](your-vercel-link-here)
+Deployed and ready to play on Vercel: [Live Demo](snakefy.vercel.app)
 
 Perfect for showcasing frontend skills, learning game development, or just enjoying a classic game with a modern twist!
