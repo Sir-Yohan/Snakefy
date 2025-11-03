@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Snake Game</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Modern Snake Game</h1>
+            <p class="subtitle">Control the snake, eat the food, and grow as long as possible!</p>
+        </header>
+        
+        <div class="game-container">
+            <div class="game-board">
+                <canvas id="gameCanvas"></canvas>
+                <div class="game-over" id="gameOver">
+                    <h2>Game Over</h2>
+                    <p id="finalScore">Score: 0</p>
+                    <button id="restartButton">Play Again</button>
+                </div>
+            </div>
+            
+            <div class="game-ui">
+                <div class="score-container">
+                    <div class="score-title">Current Score</div>
+                    <div class="score" id="score">0</div>
+                    <div class="high-score" id="highScore">High Score: 0</div>
+                </div>
+                
+                <div class="controls">
+                    <h3 class="control-title">Game Controls</h3>
+                    <div class="control-buttons">
+                        <button id="startButton">Start Game</button>
+                        <button id="pauseButton" disabled>Pause</button>
+                        <button id="resetButton">Reset</button>
+                        <button id="soundToggle">Sound: On</button>
+                    </div>
+                </div>
+                
+                <div class="instructions">
+                    <h3>How to Play</h3>
+                    <ul>
+                        <li>Use arrow keys or swipe to change direction</li>
+                        <li>Eat the red food to grow and earn points</li>
+                        <li>Avoid hitting walls or yourself</li>
+                        <li>The game speeds up as you grow</li>
+                    </ul>
+                </div>
+                
+                <div class="mobile-controls">
+                    <button class="up" id="upButton">↑</button>
+                    <button class="left" id="leftButton">←</button>
+                    <button class="right" id="rightButton">→</button>
+                    <button class="down" id="downButton">↓</button>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
+</html>
